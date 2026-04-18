@@ -1,21 +1,26 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a86ff,100:8338ec&height=200&section=header&text=Siam%20Ferdous&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0F6E56&height=200&section=header&text=Siam%20Ferdous&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=ffffff" />
 </div>
 
-<h3 align="center">Aspiring Full-Stack Developer | Machine Learning Enthusiast | CS Graduate @ BRAC University</h3>
+<h3 align="center">Software Engineer · Full-Stack Development · CS Graduate @ BRAC University</h3>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Learning+by+building+full-stack+projects;Exploring+machine+learning+step+by+step;Turning+ideas+into+working+applications;Growing+as+an+early-career+developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=0A66C2&center=true&vCenter=true&width=650&lines=Building+reliable+software+end+to+end;Python+%7C+JavaScript+%7C+TypeScript;React+%7C+Django+%7C+Node.js+%7C+Express.js;Turning+ideas+into+working+products" alt="Typing SVG" />
 </div>
+
+<br/>
 
 ## About Me
 
-I am a recent Computer Science graduate from BRAC University with a growing interest in software and AI engineering. During my studies and training, I worked on full‑stack web projects and other modern tools, focusing on both frontend and backend development, collaborating with a team and following clean code and Git‑based workflows. Right now I am focusing on strengthening my foundations, building small side projects, and slowly moving deeper into Python and machine learning so I can contribute to real‑world AI products in the near future.
+Software engineer who enjoys building things end to end — from designing a database schema to shipping a working UI. I care about writing clean, maintainable code and understanding the systems I work on.
 
-- CS Graduate from **BRAC University**  
-- Building with **modern web technologies** and **Python**  
-- Exploring **Machine Learning** through projects  
-- Passionate about **clean code** and **version control**  
+- Full-stack development with **Python, JavaScript, and TypeScript**
+- Backend with **Django REST Framework, Node.js, and Express.js**
+- Frontend with **React** and **Tailwind CSS**
+- Databases: **PostgreSQL, MongoDB, MySQL, Firebase**
+- DevOps: **Docker, Azure, GitHub Actions, CI/CD pipelines**
+
+---
 
 ## GitHub Stats
 
@@ -28,11 +33,11 @@ I am a recent Computer Science graduate from BRAC University with a growing inte
   <img height="180em" src="https://streak-stats.demolab.com/?user=siamfs&theme=tokyonight&hide_border=true" alt="Streak" />
 </div>
 
-## Most Used Languages
-
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siamfs&theme=tokyonight" alt="Most Used Languages" />
 </div>
+
+---
 
 ## Tech Stack
 
@@ -40,52 +45,43 @@ I am a recent Computer Science graduate from BRAC University with a growing inte
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Frameworks & Libraries**
+**Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+**Backend**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
-**Machine Learning**
+**Database & Cloud**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154f3c?style=for-the-badge&logo=python&logoColor=white)
-
-**Databases & Tools**
-
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+**Tools & DevOps**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 </div>
 
-## What I Bring
-
-<div align="center">
-
-| Skill | Description |
-|:-----:|:-----------:|
-| **Full-Stack** | Comfortable working across frontend and backend |
-| **Problem-Solving** | Break problems into manageable steps |
-| **ML & Data** | Learning hands-on with scikit-learn, PyTorch, and NLP |
-| **Collaboration** | Experience with Git workflows and team projects |
-| **Continuous Learning** | Always exploring new tools and technologies |
-
-</div>
+---
 
 ## Let's Connect
 
@@ -94,10 +90,13 @@ I am a recent Computer Science graduate from BRAC University with a growing inte
     <img src="https://img.shields.io/badge/Email-siamferdous1%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/siam-ferdous" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-siam--ferdous-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://siam-ferdous-portfolio.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a86ff,100:8338ec&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0F6E56&height=100&section=footer" />
 </div>
