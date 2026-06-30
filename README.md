@@ -25,7 +25,6 @@ I enjoy designing scalable systems, building reliable backend services, and turn
 - AI, LLMs & Agentic AI
 - Machine Learning & NLP
 - Automation & Web Scraping
-- Cloud & DevOps
 - Clean Architecture & Scalable Systems
 
 ---
