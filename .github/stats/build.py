@@ -123,7 +123,7 @@ def bars(values, x0, y0, pitch, size, rows, t, theme):
     return "".join(out)
 
 
-STYLE = ("<style>@keyframes b{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}"
+STYLE = ("<style>@keyframes b{0%{opacity:.3}100%{opacity:1}}"
          ".b{animation:b .5s both}@media(prefers-reduced-motion:reduce){.b{animation:none}}</style>")
 
 
