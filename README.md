@@ -47,10 +47,10 @@ Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered autom
 ### On GitHub
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siamfs&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siamfs&theme=github" width="832" alt="Contributions over the last year"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siamfs&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siamfs&theme=github" width="272" alt="Commits, pull requests and repositories"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siamfs&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siamfs&theme=github" width="272" alt="Top languages by commit"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siamfs&theme=github_dark&utcOffset=6"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siamfs&theme=github&utcOffset=6" width="272" alt="Commits by hour of the day, Dhaka time"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gh-year-dark.svg"><img src="./assets/gh-year-light.svg" width="836" alt="My contributions by week over the last year"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gh-numbers-dark.svg"><img src="./assets/gh-numbers-light.svg" width="276" alt="My commits, pull requests and repos worked on"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gh-languages-dark.svg"><img src="./assets/gh-languages-light.svg" width="276" alt="The languages I commit in"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gh-hours-dark.svg"><img src="./assets/gh-hours-light.svg" width="276" alt="The hours I commit at, Dhaka time"></picture>
 </p>
 
 ### Let's connect

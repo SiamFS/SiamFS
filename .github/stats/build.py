@@ -40,21 +40,21 @@ def query(q, **variables):
 def fetch():
     now = datetime.now(timezone.utc)
     user = query("""query($l:String!){user(login:$l){id createdAt pullRequests{totalCount}
-        repositories(ownerAffiliations:OWNER,privacy:PUBLIC){totalCount}
-        repositoriesContributedTo(contributionTypes:[COMMIT,PULL_REQUEST,ISSUE,REPOSITORY]){totalCount}
+        repositories(ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false){totalCount}
         contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}""", l=LOGIN)["user"]
     joined = datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00"))
 
-    total, commits, langs, colors = 0, 0, Counter(), {}
+    total, commits, langs, colors, worked_on = 0, 0, Counter(), {}, set()
     for year in range(joined.year, now.year + 1):
         c = query("""query($l:String!,$a:DateTime!,$b:DateTime!){user(login:$l){contributionsCollection(from:$a,to:$b){
             totalCommitContributions contributionCalendar{totalContributions}
             commitContributionsByRepository(maxRepositories:100){contributions{totalCount}
-            repository{primaryLanguage{name color}}}}}}""", l=LOGIN, a=f"{year}-01-01T00:00:00Z", b=f"{year}-12-31T23:59:59Z")
+            repository{nameWithOwner primaryLanguage{name color}}}}}}""", l=LOGIN, a=f"{year}-01-01T00:00:00Z", b=f"{year}-12-31T23:59:59Z")
         c = c["user"]["contributionsCollection"]
         total += c["contributionCalendar"]["totalContributions"]
         commits += c["totalCommitContributions"]
         for r in c["commitContributionsByRepository"]:
+            worked_on.add(r["repository"]["nameWithOwner"])
             lang = r["repository"]["primaryLanguage"]
             if lang and lang["name"] != "Jupyter Notebook":
                 langs[lang["name"]] += r["contributions"]["totalCount"]
@@ -74,7 +74,7 @@ def fetch():
     return dict(
         total=total, commits=commits, joined=joined.year,
         repos=user["repositories"]["totalCount"], prs=user["pullRequests"]["totalCount"],
-        contributed=user["repositoriesContributedTo"]["totalCount"],
+        worked_on=len(worked_on),
         weeks=[(w["contributionDays"][0]["date"], sum(d["contributionCount"] for d in w["contributionDays"])) for w in weeks],
         langs=[(n, c, colors[n]) for n, c in langs.most_common(5)], hours=hours,
     )
@@ -163,9 +163,9 @@ def draw(d):
         save("gh-year", theme, 836, 190, f"{d['total']:,} contributions. Chart: contributions by week over the last year", b)
 
         b = [panel(276, 150, t), text("What I did", 16, 29, 16, "B", t["ink"])]
-        for k, (n, label) in enumerate([(short(d["commits"]), "commits"), (short(d["prs"]), "pull requests"), (short(d["contributed"]), "repos contributed to")]):
+        for k, (n, label) in enumerate([(short(d["commits"]), "commits"), (short(d["prs"]), "pull requests"), (short(d["worked_on"]), "repos worked on")]):
             b += [text(n, 16, 61 + k * 32, 22, "D", rainbow([0, .45, 1][k], theme)), text(label, 88, 60 + k * 32, 14.5, "M", t["mut"])]
-        save("gh-numbers", theme, 276, 150, f"{short(d['commits'])} commits, {d['prs']} pull requests, contributed to {d['contributed']} repos", b)
+        save("gh-numbers", theme, 276, 150, f"{short(d['commits'])} commits, {d['prs']} pull requests, {d['worked_on']} repos worked on", b)
 
         pct = shares(d["langs"])
         b = [panel(276, 150, t), text("Languages I commit in", 16, 29, 16, "B", t["ink"])]
