@@ -37,11 +37,11 @@ Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered autom
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-languages-dark.svg"><img src="./assets/tools-languages-light.svg" width="276" alt="Languages: Python, JavaScript, TypeScript, Java, SQL"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-frontend-dark.svg"><img src="./assets/tools-frontend-light.svg" width="276" alt="Frontend: React, Next.js, Flutter, Tailwind CSS"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-backend-dark.svg"><img src="./assets/tools-backend-light.svg" width="276" alt="Backend: Django, Spring Boot, Node.js, Express.js, REST APIs"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-ai-dark.svg"><img src="./assets/tools-ai-light.svg" width="276" alt="AI and ML: PyTorch, Scikit-learn, OpenCV, Hugging Face, LLMs, NLP"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-databases-dark.svg"><img src="./assets/tools-databases-light.svg" width="276" alt="Databases: PostgreSQL, MongoDB, MySQL, Firebase"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-ai-dark.svg"><img src="./assets/tools-ai-light.svg" width="276" alt="AI and ML: PyTorch, Scikit-learn, OpenCV, Hugging Face, Pandas, NumPy"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-devops-dark.svg"><img src="./assets/tools-devops-light.svg" width="276" alt="DevOps and tools: Docker, GitHub Actions, Azure, Linux, Playwright, SonarQube"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-frontend-dark.svg"><img src="./assets/tools-frontend-light.svg" width="276" alt="Frontend: React, Next.js, Flutter, Tailwind CSS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-backend-dark.svg"><img src="./assets/tools-backend-light.svg" width="276" alt="Backend: Django, Spring Boot, Node.js, Express.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-databases-dark.svg"><img src="./assets/tools-databases-light.svg" width="276" alt="Databases: PostgreSQL, MongoDB, MySQL, Firebase"></picture>
 </p>
 
 ### On GitHub
