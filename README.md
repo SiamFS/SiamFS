@@ -33,7 +33,7 @@ Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered autom
 
 </details>
 
-### Tools
+### Skills
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-languages-dark.svg"><img src="./assets/tools-languages-light.svg" width="276" alt="Languages: Python, JavaScript, TypeScript, Java, SQL"></picture>
