@@ -6,15 +6,13 @@ Hi, I'm Siam, a software engineer from Dhaka. I like building web apps from the 
 
 Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered automation.
 
-[Portfolio](https://siam-ferdous-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/siam-ferdous) · [siamferdous1@gmail.com](mailto:siamferdous1@gmail.com)
-
 ### Projects
 
 <p align="center">
   <a href="https://github.com/SiamFS/StandupStrip"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/standupstrip-dark.svg"><img src="./assets/standupstrip-light.svg" width="412" alt="StandUpStrip: daily standups without the meeting, with AI-written team summaries"></picture></a>
   <a href="https://github.com/SiamFS/Engage_Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/engageanalytics-dark.svg"><img src="./assets/engageanalytics-light.svg" width="412" alt="EngageAnalytics: shows how people feel while they watch a video ad"></picture></a>
   <a href="https://github.com/SiamFS/Breast-ultrasound-segmentations"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ultrasound-dark.svg"><img src="./assets/ultrasound-light.svg" width="412" alt="Breast Ultrasound: finds and classifies tumours in ultrasound scans"></picture></a>
-  <a href="https://github.com/SiamFS/sisa-class-unlearning"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/unlearning-dark.svg"><img src="./assets/unlearning-light.svg" width="412" alt="Machine Unlearning: makes a trained image model forget one whole class"></picture></a>
+  <a href="https://github.com/SiamFS/TraditionalML_Tabular_Classification"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/early-warning-dark.svg"><img src="./assets/early-warning-light.svg" width="412" alt="Student Early Warning: spots students who may fail, early enough to help them"></picture></a>
   <a href="https://github.com/SiamFS/Boi_Paben"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/boipaben-dark.svg"><img src="./assets/boipaben-light.svg" width="412" alt="BoiPaben: a marketplace for buying and selling books"></picture></a>
   <a href="https://github.com/SiamFS/notice-101"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/notice-101-dark.svg"><img src="./assets/notice-101-light.svg" width="412" alt="Notice 101: a notice board app for students, in English and Bangla"></picture></a>
 </p>
@@ -25,7 +23,6 @@ Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered autom
 
 | Repo | What it is |
 | :-- | :-- |
-| [Student Early Warning](https://github.com/SiamFS/TraditionalML_Tabular_Classification) | Spots students who may fail, early enough to help them |
 | [CIFAR-10 Classifier](https://github.com/SiamFS/cifar10-classifier) | A small ResNet-20 that gets 93% on CIFAR-10. [Try it](https://huggingface.co/spaces/SiamFS/cifar10-classifier) |
 | [Text Classification](https://github.com/SiamFS/Text_Classification) | Classic ML against neural networks on the same questions |
 | [ByteSpace](https://github.com/SiamFS/bytespace-new) | A learning platform built from a Figma design. [Live](https://bytespace-new-taupe.vercel.app) |
@@ -54,4 +51,13 @@ Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered autom
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siamfs&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siamfs&theme=github" width="272" alt="Commits, pull requests and repositories"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siamfs&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siamfs&theme=github" width="272" alt="Top languages by commit"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siamfs&theme=github_dark&utcOffset=6"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=siamfs&theme=github&utcOffset=6" width="272" alt="Commits by hour of the day, Dhaka time"></picture>
+</p>
+
+### Let's connect
+
+<p align="center">
+  <a href="mailto:siamferdous1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg"><img src="./assets/link-email-light.svg" width="204" alt="Email siamferdous1@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/siam-ferdous"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" width="204" alt="LinkedIn"></picture></a>
+  <a href="https://siam-ferdous-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg"><img src="./assets/link-portfolio-light.svg" width="204" alt="Portfolio"></picture></a>
+  <a href="https://huggingface.co/SiamFS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-huggingface-dark.svg"><img src="./assets/link-huggingface-light.svg" width="204" alt="Hugging Face"></picture></a>
 </p>
