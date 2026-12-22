@@ -14,7 +14,7 @@ Right now I'm exploring agentic AI, NLP, scalable backends, and AI-powered autom
   <a href="https://github.com/SiamFS/Breast-ultrasound-segmentations"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ultrasound-dark.svg"><img src="./assets/ultrasound-light.svg" width="412" alt="Breast Ultrasound: finds and classifies tumours in ultrasound scans"></picture></a>
   <a href="https://github.com/SiamFS/TraditionalML_Tabular_Classification"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/early-warning-dark.svg"><img src="./assets/early-warning-light.svg" width="412" alt="Student Early Warning: spots students who may fail, early enough to help them"></picture></a>
   <a href="https://github.com/SiamFS/Boi_Paben"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/boipaben-dark.svg"><img src="./assets/boipaben-light.svg" width="412" alt="BoiPaben: a marketplace for buying and selling books"></picture></a>
-  <a href="https://github.com/SiamFS/notice-101"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/notice-101-dark.svg"><img src="./assets/notice-101-light.svg" width="412" alt="Notice 101: a notice board app for students, in English and Bangla"></picture></a>
+  <a href="https://github.com/SiamFS/BoiPaben_Flutter_App"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/boipaben-mobile-dark.svg"><img src="./assets/boipaben-mobile-light.svg" width="412" alt="BoiPaben Mobile: browse, buy and sell books from your phone"></picture></a>
 </p>
 
 <details>
